@@ -1,0 +1,29 @@
+{
+  "network": "testnet",
+  "deployed_at": "2026-12-03T12:12:37.462Z",
+  "deployer": "0x70A6F946eEeA28cE60b6cccf5588a8EFd231C5C2",
+  "sepolia_chain_id": 11155111,
+  "lasna_chain_id": 5318007,
+  "risk_oracle": "0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD",
+  "aegis_reactive": "0xE12b8b2260A70fFE9C7f55f0d4d8e3cc6659aC2c",
+  "aegis_vault": "0x4B27F6CE95B465Df806CB1AE88D3a0E004921357",
+  "callback_proxy_sepolia": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4",
+  "system_contract": "0x8888888888888888888888888888888888888888",
+  "callback_gas_limit": 2000000,
+  "note": "Redeploy 2026-12-03: CALLBACK_GAS_LIMIT 500k -> 2M (enterDefensive OOG at 500k). RiskOracle reused.",
+  "previous_deployment": {
+    "deployed_at": "2026-12-02T05:21:36.432Z",
+    "risk_oracle": "0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD",
+    "aegis_reactive": "0xF5dEB9F2d4dDef449B523AD33617Dd0d577C275e",
+    "aegis_vault": "0x615a29f910f81629aadA5c50102d99A765c6A761"
+  },
+  "transactions": {
+    "oracle_deploy": "0xac373a91ed3d88a2b81e72600402a57fca227d1d49794a57a02ae56e9cf4e3ab",
+    "reactive_deploy": "0xf3e7e86c6bdc8032c034cc095ba73e9fecfc07adeb949e310f00a25a99ef54cb",
+    "vault_deploy": "0x5c2b48b5c4a3f95659e21b120bb81e6bbdae87b79b027cdbb445fd10880b53fb",
+    "set_vault": "0xded9d13f508dca568093a62efbde85987f86dbad1a04933605efca932fcc3050",
+    "deposit_reactive": "0x13571dccd16029f2c0e543acc1c102990389f10afc962e3e4491a07791db96b0",
+    "deposit_vault": "0x84f34a316df79df7b97ce125f8726d6a985dee19b8e4fcb3e62d4aacffe5bf47",
+    "vault_seed": "0x94d9ec9fb2a9d122982731062966c3e73af55d812630a816c7a650f8455423ae"
+  }
+}

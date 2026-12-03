@@ -1,0 +1,111 @@
+{
+  "started_at": "2026-12-03T12:12:48.175Z",
+  "steps": [
+    {
+      "name": "publish STRESS signal (origin event)",
+      "at": "2026-12-03T12:13:14.311Z",
+      "model": {
+        "score": 100,
+        "danger": true,
+        "threshold": 70,
+        "features": {
+          "z_last_return": -0.811,
+          "volatility_x100": 3.7116,
+          "max_drawdown_x100": 28.6392,
+          "momentum_x100": -16.5521
+        }
+      },
+      "tx": "0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794",
+      "block": 12262988,
+      "url": "https://sepolia.etherscan.io/tx/0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794"
+    },
+    {
+      "name": "reactive contract reacted (Lasna)",
+      "at": "2026-12-03T12:13:16.180Z",
+      "callback_count": 1,
+      "defensive": true,
+      "last_score": 100,
+      "waited_ms": 1192,
+      "ok": true
+    },
+    {
+      "name": "vault entered defensive mode (callback delivered)",
+      "at": "2026-12-03T12:13:27.518Z",
+      "defensive": true,
+      "last_score": 100,
+      "waited_ms": 11023,
+      "ok": true,
+      "loop_ms": 38724
+    },
+    {
+      "name": "withdrawal blocked while defensive",
+      "at": "2026-12-03T12:13:27.702Z",
+      "error": "execution reverted (unknown custom error)"
+    },
+    {
+      "name": "publish CALM signal (origin event)",
+      "at": "2026-12-03T12:13:48.939Z",
+      "model": {
+        "score": 3,
+        "danger": false,
+        "threshold": 70,
+        "features": {
+          "z_last_return": 0.3057,
+          "volatility_x100": 0.3831,
+          "max_drawdown_x100": 1.1046,
+          "momentum_x100": 0.1391
+        }
+      },
+      "tx": "0x391b181ada928f160f4f94b8a56e8578336035bba1fd80e4621c40195b8b1311",
+      "block": 12262991,
+      "url": "https://sepolia.etherscan.io/tx/0x391b181ada928f160f4f94b8a56e8578336035bba1fd80e4621c40195b8b1311"
+    },
+    {
+      "name": "vault left defensive mode",
+      "at": "2026-12-03T12:14:00.221Z",
+      "defensive": false,
+      "waited_ms": 11176,
+      "ok": true
+    },
+    {
+      "name": "withdrawal works again",
+      "at": "2026-12-03T12:14:13.510Z",
+      "tx": "0x2b2ebb459075b418eaee1a996e23b4b0818915c2275ce67bf40f4916df71b929",
+      "block": 12262993,
+      "url": "https://sepolia.etherscan.io/tx/0x2b2ebb459075b418eaee1a996e23b4b0818915c2275ce67bf40f4916df71b929",
+      "balance_before": "0.05",
+      "balance_after": "0.04"
+    }
+  ],
+  "finished_at": "2026-12-03T12:14:13.510Z",
+  "contracts": {
+    "network": "testnet",
+    "deployed_at": "2026-12-03T12:12:37.462Z",
+    "deployer": "0x70A6F946eEeA28cE60b6cccf5588a8EFd231C5C2",
+    "sepolia_chain_id": 11155111,
+    "lasna_chain_id": 5318007,
+    "risk_oracle": "0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD",
+    "aegis_reactive": "0xE12b8b2260A70fFE9C7f55f0d4d8e3cc6659aC2c",
+    "aegis_vault": "0x4B27F6CE95B465Df806CB1AE88D3a0E004921357",
+    "callback_proxy_sepolia": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4",
+    "system_contract": "0x8888888888888888888888888888888888888888",
+    "callback_gas_limit": 2000000,
+    "note": "Redeploy 2026-12-03: CALLBACK_GAS_LIMIT 500k -> 2M (enterDefensive OOG at 500k). RiskOracle reused.",
+    "previous_deployment": {
+      "deployed_at": "2026-12-02T05:21:36.432Z",
+      "risk_oracle": "0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD",
+      "aegis_reactive": "0xF5dEB9F2d4dDef449B523AD33617Dd0d577C275e",
+      "aegis_vault": "0x615a29f910f81629aadA5c50102d99A765c6A761"
+    },
+    "transactions": {
+      "oracle_deploy": "0xac373a91ed3d88a2b81e72600402a57fca227d1d49794a57a02ae56e9cf4e3ab",
+      "reactive_deploy": "0xf3e7e86c6bdc8032c034cc095ba73e9fecfc07adeb949e310f00a25a99ef54cb",
+      "vault_deploy": "0x5c2b48b5c4a3f95659e21b120bb81e6bbdae87b79b027cdbb445fd10880b53fb",
+      "set_vault": "0xded9d13f508dca568093a62efbde85987f86dbad1a04933605efca932fcc3050",
+      "deposit_reactive": "0x13571dccd16029f2c0e543acc1c102990389f10afc962e3e4491a07791db96b0",
+      "deposit_vault": "0x84f34a316df79df7b97ce125f8726d6a985dee19b8e4fcb3e62d4aacffe5bf47",
+      "vault_seed": "0x94d9ec9fb2a9d122982731062966c3e73af55d812630a816c7a650f8455423ae"
+    }
+  },
+  "total_loop_ms": 84717
+}

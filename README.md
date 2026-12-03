@@ -38,9 +38,9 @@ contract never sees prices — it reacts to the model's on-chain verdict.
 
 | Contract | Chain | Address |
 | --- | --- | --- |
-| `RiskOracle` | Ethereum Sepolia (11155111) | _TBD after deploy_ |
-| `AegisReactive` | Reactive Lasna (5318007) | _TBD after deploy_ |
-| `AegisVault` | Ethereum Sepolia (11155111) | _TBD after deploy_ |
+| `RiskOracle` | Ethereum Sepolia (11155111) | `0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD` |
+| `AegisReactive` | Reactive Lasna (5318007) | `0xE12b8b2260A70fFE9C7f55f0d4d8e3cc6659aC2c` |
+| `AegisVault` | Ethereum Sepolia (11155111) | `0x4B27F6CE95B465Df806CB1AE88D3a0E004921357` |
 
 Callback proxy (Sepolia): `0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4`
 System contract (Lasna): `0x8888888888888888888888888888888888888888`

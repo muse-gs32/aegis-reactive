@@ -1,0 +1,21 @@
+{
+  "network": "testnet",
+  "deployed_at": "2026-12-02T05:21:36.432Z",
+  "deployer": "0x70A6F946eEeA28cE60b6cccf5588a8EFd231C5C2",
+  "sepolia_chain_id": 11155111,
+  "lasna_chain_id": 5318007,
+  "risk_oracle": "0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD",
+  "aegis_reactive": "0xF5dEB9F2d4dDef449B523AD33617Dd0d577C275e",
+  "aegis_vault": "0x615a29f910f81629aadA5c50102d99A765c6A761",
+  "callback_proxy_sepolia": "0xAa14d9Cd0f788Ca23d11805986C1d8bd035D23b4",
+  "system_contract": "0x8888888888888888888888888888888888888888",
+  "transactions": {
+    "oracle_deploy": "0xac373a91ed3d88a2b81e72600402a57fca227d1d49794a57a02ae56e9cf4e3ab",
+    "reactive_deploy": "0xa17e8294493293352c9517e6dbe447199dae8624286cf381cb881b9bcc9d8944",
+    "vault_deploy": "0x7f785bcf6cdf8d6d73016a467eada8477fb82618aa04f6f54a5053b24bcde637",
+    "set_vault": "0x3d1835924eae0e2bfebb2996a2577309ffdd449838acb3ee1ddb4afa5482b0bb",
+    "deposit_reactive": "0xaf5bbc2d1c031bd13f2ff6d8b9998fdd287a79ba8b378f7fd696dfcfaaf537d9",
+    "deposit_vault": "0x2e7f368fdf01545599b81a6f9b9c6f023c1a2a26e6fe22ed4aed5bb3065b949b",
+    "vault_seed": "0x08ef31d7562bd1493065a393312ce8dfb802f3157a8e28e513351732a461095d"
+  }
+}

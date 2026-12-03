@@ -24,7 +24,11 @@ contract AegisReactive {
         0xa65f96fc951c35ead38878e0f0b7a3c744a6f5ccc1476b313353ce31712313ad;
 
     /// @notice Gas limit requested for destination callbacks (>= 100_000 minimum).
-    uint64 internal constant CALLBACK_GAS_LIMIT = 500_000;
+    /// @dev Raised 2026-12-03 from 500_000 to 2_000_000: enterDefensive
+    /// callbacks deterministically ran out of gas on Sepolia at the old
+    /// limit (target txs burned exactly 322,728 gas and failed), while
+    /// the cheaper exitDefensive always delivered.
+    uint64 internal constant CALLBACK_GAS_LIMIT = 2_000_000;
 
     /// @notice keccak256("RiskSignal(uint256,bool,uint256)")
     uint256 public immutable riskTopic0;

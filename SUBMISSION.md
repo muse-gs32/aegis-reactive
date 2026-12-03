@@ -44,13 +44,18 @@ the full loop locally with mock system/proxy contracts; the live demo
 
 | Contract | Chain | Address |
 | --- | --- | --- |
-| RiskOracle | Ethereum Sepolia (11155111) | _TBD — run `npm run deploy`_ |
-| AegisReactive | Reactive Lasna (5318007) | _TBD_ |
-| AegisVault | Ethereum Sepolia (11155111) | _TBD_ |
+| RiskOracle | Ethereum Sepolia (11155111) | `0xe680651Bc085f2DA1AAf0b0D5058A72640F97BeD` |
+| AegisReactive | Reactive Lasna (5318007) | `0xE12b8b2260A70fFE9C7f55f0d4d8e3cc6659aC2c` |
+| AegisVault | Ethereum Sepolia (11155111) | `0x4B27F6CE95B465Df806CB1AE88D3a0E004921357` |
 
 ## Full-loop transaction hashes
 
-_TBD — filled from `demo/evidence.json` after `npm run demo`._
+Full loop verified 2026-12-03 20:13 CST (demo run #5, after CALLBACK_GAS_LIMIT 500k → 2M redeploy). Evidence: `demo/evidence.json`.
+
+- STRESS signal (origin): https://sepolia.etherscan.io/tx/0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794 (block 12262988)
+- Vault entered defensive (callback delivered in ~11 s, full loop 38.7 s)
+- CALM signal (origin): https://sepolia.etherscan.io/tx/0x391b181ada928f160f4f94b8a56e8578336035bba1fd80e4621c40195b8b1311 (block 12262991)
+- Vault left defensive (~11 s); withdrawal works again: https://sepolia.etherscan.io/tx/0x2b2ebb459075b418eaee1a996e23b4b0818915c2275ce67bf40f4916df71b929 (block 12262993)
 
 - Origin event (STRESS RiskSignal on Sepolia): _TBD_
 - Reactive reaction on Lasna (callback requested): _TBD_

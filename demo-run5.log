@@ -1,0 +1,78 @@
+
+> aegis-reactive@1.0.0 demo
+> node scripts/demo.mjs
+
+protected balance before demo: 0.05 ETH
+
+== publish STRESS signal (origin event) == {
+  "model": {
+    "score": 100,
+    "danger": true,
+    "threshold": 70,
+    "features": {
+      "z_last_return": -0.811,
+      "volatility_x100": 3.7116,
+      "max_drawdown_x100": 28.6392,
+      "momentum_x100": -16.5521
+    }
+  },
+  "tx": "0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794",
+  "block": 12262988,
+  "url": "https://sepolia.etherscan.io/tx/0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794"
+}
+
+== reactive contract reacted (Lasna) == {
+  "callback_count": 1,
+  "defensive": true,
+  "last_score": 100,
+  "waited_ms": 1192,
+  "ok": true
+}
+
+== vault entered defensive mode (callback delivered) == {
+  "defensive": true,
+  "last_score": 100,
+  "waited_ms": 11023,
+  "ok": true,
+  "loop_ms": 38724
+}
+
+== withdrawal blocked while defensive == {
+  "error": "execution reverted (unknown custom error)"
+}
+
+== publish CALM signal (origin event) == {
+  "model": {
+    "score": 3,
+    "danger": false,
+    "threshold": 70,
+    "features": {
+      "z_last_return": 0.3057,
+      "volatility_x100": 0.3831,
+      "max_drawdown_x100": 1.1046,
+      "momentum_x100": 0.1391
+    }
+  },
+  "tx": "0x391b181ada928f160f4f94b8a56e8578336035bba1fd80e4621c40195b8b1311",
+  "block": 12262991,
+  "url": "https://sepolia.etherscan.io/tx/0x391b181ada928f160f4f94b8a56e8578336035bba1fd80e4621c40195b8b1311"
+}
+
+== vault left defensive mode == {
+  "defensive": false,
+  "waited_ms": 11176,
+  "ok": true
+}
+
+== withdrawal works again == {
+  "tx": "0x2b2ebb459075b418eaee1a996e23b4b0818915c2275ce67bf40f4916df71b929",
+  "block": 12262993,
+  "url": "https://sepolia.etherscan.io/tx/0x2b2ebb459075b418eaee1a996e23b4b0818915c2275ce67bf40f4916df71b929",
+  "balance_before": "0.05",
+  "balance_after": "0.04"
+}
+
+DEMO COMPLETE — full loop verified on testnet.
+evidence: /home/hatch/workspace/reactive-omni/demo/evidence.json
+origin event: https://sepolia.etherscan.io/tx/0x0d0406c668da9025c8c9937ccc393210e05fd451886ef76d008d89b4f7ba5794
+vault defensive proof: see evidence.json
